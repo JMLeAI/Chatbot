@@ -45,7 +45,7 @@ if Question:
     with st.chat_message("assistant"):
         st.write(answer)
 
-    st.session_state.message.append({
+    st.session_state.messages.append({
         "role": "assistant",
         "content": answer
     })
