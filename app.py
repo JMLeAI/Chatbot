@@ -1,17 +1,15 @@
 #chatbot
 import streamlit as st
 
-col1,col2 = st.columns([1,4])
-
-with col1:
     st.set_page_config(
         page_title="LeAI Chatbot",
         page_icon="🤖"
+
+col1,col2 = st.columns([1,4])
+
+with col1:
+    st.image("images/Albea Logo.png", width=150)
     )
-
-
-st.image("images/Albea Logo.png", width=150)
-
 
 st.title(":blue[LeAI Chatbot, Jose Leal Assistant]")
 st.write("¡Hello! I am your virtual assistant, I was created from Jose Leal, feel free to ask whatever you want, I'm always happy to help.")
