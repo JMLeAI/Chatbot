@@ -5,7 +5,7 @@ st.set_page_config(
     page_title="LeAI Chatbot",
     page_icon="🤖"
 )
-st.image("Albea Logo.png", width=200)
+st.image("images/Albea Logo.png", width=200)
 st.title(":blue[LeAI Chatbot, Jose Leal Assistant]")
 st.write("¡Hello! I am your virtual assistant, I was created from Jose Leal, feel free to ask whatever you want, I'm always happy to help.")
 
