@@ -6,7 +6,7 @@ st.set_page_config(
     page_icon="🤖"
 )
 
-st.title("<h1 style='color: ##38BDF8;'>LeAI Chatbot, Jose Leal Assistant")
+st..markdown("<h1 style='color: ##38BDF8;'>LeAI Chatbot, Jose Leal Assistant")
 st.write("¡Hello! I am your virtual assistant, I was created from Jose Leal, feel free to ask whatever you want, I'm always happy to help.")
 
 if "messages" not in st.session_state:
