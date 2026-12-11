@@ -6,7 +6,7 @@ st.set_page_config(
     page_icon="🤖"
 )
 
-st..markdown(
+st.markdown(
     """
     <h1 style='color: ##38BDF8; font-size: 45px;'>
     LeAI Chatbot, Jose Leal Assistant
