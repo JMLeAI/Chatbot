@@ -8,8 +8,8 @@ st.set_page_config(
 
 st.markdown(
     """
-    <h1 style='color: ##38BDF8; font-size: 45px;'>
-    LeAI Chatbot, Jose Leal Assistant
+    <h1 style="color: #38BDF8 !important;">
+        LeAI Chatbot, Jose Leal Assistant
     </h1>
     """,
     unsafe_allow_html=True
