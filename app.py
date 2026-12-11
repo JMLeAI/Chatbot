@@ -6,7 +6,7 @@ st.set_page_config(
     page_icon="🤖"
 )
 
-st.title("Chatbot")
+st.title("LeAI Chatbot, Jose Leal Assistant")
 st.write("¡Hello! I am your virtual assistant.")
 
 if "messages" not in st.session_state:
