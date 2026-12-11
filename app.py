@@ -10,7 +10,7 @@ st.set_page_config(
 col1,col2 = st.columns([1,4])
 
 with col1:
-    st.image("images/Albea Logo.png", width=250)
+    st.image("images/Albea Logo.png", width=350)
 
 with col2:
     st.title(":blue[LeAI Chatbot, Jose Leal Assistant]")
