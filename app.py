@@ -9,6 +9,11 @@ st.set_page_config(
 st.title("LeAI Chatbot, Jose Leal Assistant")
 st.write("¡Hello! I am your virtual assistant, I was created from Jose Leal, feel free to ask whatever you want, I'm always happy to help.")
 
+st.markdown(
+    "<h1 style='color: #A855F7;'>🤖 LeAI Chatbot</h1>",
+    unsafe_allow_html=True
+)
+
 if "messages" not in st.session_state:
     st.session_state.messages = []
 
