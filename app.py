@@ -1,10 +1,10 @@
 #chatbot
 import streamlit as st
 
-    st.set_page_config(
-        page_title="LeAI Chatbot",
-        page_icon="🤖"
-    )
+st.set_page_config(
+    page_title="LeAI Chatbot",
+    page_icon="🤖"
+)
 
 
 col1,col2 = st.columns([1,4])
