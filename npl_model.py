@@ -54,17 +54,17 @@ Model.fit(x, Intentions)
 def detect_intentions(text):
   text_vectorizer = vectorizer.transform([text])
 
+  if text_vectorizer.nnz == 0:
+    return "Unknown"
+    
   probabilities = Model.predict_proba(text_vectorizer)[0]
 
   max_probability = probabilities.max()
-
-  Intentions = Model.Classes_[probabilities.argmax()]
-
-  if text_vectorizer.nnz == 0:
-    return "Unknown"
-
+  
   if max_probability < 0.50:
     return "Unknown"
   
+  Intentions = Model.classes_[probabilities.argmax()]
+
   return Intentions
 
