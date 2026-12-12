@@ -7,6 +7,9 @@ Questions = [
   "Good morning",
   "What is your name?",
   "How are you?",
+  "How are you doing?",
+  "How about you?"
+  "Doing good?"
   "Tell me about Python",
   "Explain Python",
   "Tell me about you",
@@ -18,6 +21,9 @@ Intentions = [
   "Greeting",
   "Greeting",
   "Name",
+  "Feeling",
+  "Feeling",
+  "Feeling",
   "Feeling",
   "Python",
   "Python",
