@@ -46,7 +46,10 @@ if Question:
         answer = "Hello!, I am LeAI, How are you?"
 
     elif intentions == "Name":
-        anser = "I am LeAI, Jose Leal's assistant"
+        answer = "I am LeAI, Jose Leal's assistant"
+        
+    elif intentions == "Feeling":
+        answer = "I am doing good, and hope you too!, feel free to ask me what ever you want"
 
     elif intentions == "Python":
         answer = "Python is a programming language, actually I was develop there."
