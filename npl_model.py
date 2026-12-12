@@ -1,4 +1,4 @@
-from sklearn.features_extraction.text import TfidVectorizer
+from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.naive_bayes import MultinominalNB
 
 Questions = [
