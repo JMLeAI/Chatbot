@@ -25,8 +25,6 @@ for messages in st.session_state.messages:
     with st.chat_message(messages["role"]):
         st.write(messages["content"])
 
-Question = st.chat_input("Ask your question...")
-
 #Predetermined Question 
 answer = "I do not know how to answer that yet, but I'm still learning, hope Jose can imrpove me to help you with better answers:)"
 
