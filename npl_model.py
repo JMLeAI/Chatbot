@@ -44,7 +44,7 @@ def get_answer(Intentions):
         return "I'm still learning!"
 
     answers = data[
-        data["Intentions"] == Intentions
+        data["Intention"] == Intentions
     ]["Answer"].dropna().tolist()
 
     if answers:
