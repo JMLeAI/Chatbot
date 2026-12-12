@@ -2,6 +2,7 @@ from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.naive_bayes import MultinomialNB
 
 Questions = [
+  #Greeting
   "Hello",
   "Hi",
   "Good morning",
@@ -23,6 +24,7 @@ Questions = [
 ]
 
 Intentions = [
+  #Greeting
   "Greeting",
   "Greeting",
   "Greeting",
