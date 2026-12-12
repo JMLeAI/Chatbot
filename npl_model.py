@@ -47,7 +47,7 @@ def detect_intentions(text):
 
   return Model.predict(text_vectorizer)[0]
 
-def get_answer(Intentions):
+def get_answer(intention):
 
     if Intentions == "Unknown":
         return "I'm still learning!"
