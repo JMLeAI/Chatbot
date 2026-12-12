@@ -9,7 +9,7 @@ data = pd.read_excel(
 )
 
 data.columns = data.columns.str.strip()
-data = data.dropna(subset=["Question","Intention"]
+data = data.dropna(subset=["Question","Intention"])
 Questions = data["Question"].astype(str).tolist()
 Intentions = data["Intention"].astype(str).tolist()
 
