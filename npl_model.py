@@ -13,52 +13,6 @@ data = data.dropna(subset=["Question","Intention"])
 Questions = data["Question"].astype(str).tolist()
 Intentions = data["Intention"].astype(str).tolist()
 
-"""
-Questions = [
-  #Greeting
-  "Hello",
-  "Hi",
-  "Good morning",
-  "What is your name?",
-
-  #Feeling
-  "How are you?",
-  "How are you doing?",
-  "How about you?",
-  "Doing good?",
-
-  #Python
-  "Tell me about Python",
-  "Explain Python",
-
-  #You
-  "Tell me about you",
-  "Are you Jose Leal?"
-]
-
-Intentions = [
-  #Greeting
-  "Greeting",
-  "Greeting",
-  "Greeting",
-  "Name",
-
-  #Feeling
-  "Feeling",
-  "Feeling",
-  "Feeling",
-  "Feeling",
-
-  #Python
-  "Python",
-  "Python",
-
-  #You
-  "You",
-  "You"
-]
-"""
-
 vectorizer = TfidfVectorizer(
   lowercase=True,
   ngram_range=(1, 2)
