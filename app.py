@@ -39,13 +39,13 @@ if Question:
 
     intention = detect_intentions(Question)
 
-    if intention == "Greeting":
+    if intentions == "Greeting":
         answer = "Hello!, I am LeAI, How are you?"
 
-    elif intention == "Name":
+    elif intentions == "Name":
         anser = "I am LeAI, Jose Leal's assistant"
 
-    elif intention == "Python":
+    elif intentions == "Python":
         answer = "Python is a programming language, actually I was develop there."
 
     else:
