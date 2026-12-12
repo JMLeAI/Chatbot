@@ -28,7 +28,7 @@ Intentions = [
 vectorizer = TfidfVectorizer()
 x = vectorizer.fit_transform(Questions)
 
-Model = MultinominalNB()
+Model = MultinomialNB()
 Model.fit(x, Intentions)
 
 def detect_intentions(text):
