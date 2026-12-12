@@ -49,7 +49,7 @@ def detect_intentions(text):
 
 def get_answer(intention):
 
-    if Intentions == "Unknown":
+    if intention == "Unknown":
         return "I'm still learning!"
 
     answers = data[
