@@ -54,6 +54,8 @@ if Question:
     elif intentions == "Python":
         answer = "Python is a programming language, actually I was develop there."
 
+    elif intentions == "Unknown":
+        answer = "I am sorry, I do not undertand your question yet, but I'm still learning, hope Jose can imrpove me to help you with better answers:)"
     else:
         answer = "I do not know how to answer that yet, but I'm still learning, hope Jose can imrpove me to help you with better answers:)"
     
