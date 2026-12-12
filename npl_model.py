@@ -6,12 +6,18 @@ Questions = [
   "Hi",
   "Good morning",
   "What is your name?",
+
+  #Feeling
   "How are you?",
   "How are you doing?",
-  "How about you?"
-  "Doing good?"
+  "How about you?",
+  "Doing good?",
+
+  #Python
   "Tell me about Python",
   "Explain Python",
+
+  #You
   "Tell me about you",
   "Are you Jose Leal?"
 ]
@@ -21,12 +27,18 @@ Intentions = [
   "Greeting",
   "Greeting",
   "Name",
+
+  #Feeling
   "Feeling",
   "Feeling",
   "Feeling",
   "Feeling",
+
+  #Python
   "Python",
   "Python",
+
+  #You
   "You",
   "You"
 ]
