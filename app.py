@@ -2,7 +2,8 @@
 import streamlit as st
 
 from npl_model import detect_intentions
-from vision_mode import analyze_image
+from vision_model import analyze_image
+from PIL import Image
 
 st.set_page_config(
     page_title="LeAI Chatbot",
@@ -69,3 +70,27 @@ if Question:
         "content": answer
     })
 
+st.divider()
+
+st.subheader("👀 - LeAI Computer Vision")
+
+uploaded_image = st.file_uploader(
+    "Upload an image",
+    type=["jpg","jpeg","png"]
+)
+
+if uploaded_image is not None:
+    image = Image.open(uploaded_image)
+    st.image(
+     image,
+     caption="Uploaded image",
+     width=300
+    )
+if st.button("Analyze image"):
+    with st.spinner("LeAI is analyzing your image...")
+     results = analyze_image(image)
+    st.success("Analysis completed!")
+    for _, label, probability in results:
+        st.write(
+            f"🔍 {label}: {probability * 100:.2f}%"
+        )
