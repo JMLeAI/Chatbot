@@ -47,10 +47,19 @@ def detect_intentions(text):
 
   return Model.predict(text_vectorizer)[0]
 
-def get_answer(intention):
+def get_answer(intention, question):
+
+    question = question.strip().lower()
+
+    exact_match = data[
+        data["Question"].astype(str).str.strip().str.lower() == question
+    ]
+
+    if not exact_match.empty:
+        return exact_match.iloc[0]["Answer"]
 
     if intention == "Unknown":
-        return "I'm still learning!"
+        return "I'm still learning! Can you ask me differently?"
 
     answers = data[
         data["Intention"] == intention
