@@ -1,5 +1,5 @@
 import numpy as np
-from PIL import image
+from PIL import Image
 
 from tensorflow.keras.applications.resnet50 import (
  ResNet50,
