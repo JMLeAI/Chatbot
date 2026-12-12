@@ -41,7 +41,7 @@ def detect_intentions(text):
 def get_answer(Intentions):
 
     if Intentions == "Unknown":
-        return "I'm still learning! 🤖"
+        return "I'm still learning!"
 
     answers = data[
         data["Intentions"] == Intentions
