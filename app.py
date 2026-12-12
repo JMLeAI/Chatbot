@@ -30,6 +30,7 @@ Question = st.chat_input("Ask your question...")
 #Predetermined Question 
 answer = "I do not know how to answer that yet, but I'm still learning, hope Jose can imrpove me to help you with better answers:)"
 
+"""
 if Question:
 
     st.session_state.messages.append({
@@ -69,6 +70,11 @@ if Question:
         "role": "assistant",
         "content": answer
     })
+"""
+
+intentions = detect_intentions(Question)
+
+answer = get_answer(intentions)
 
 st.divider()
 
@@ -86,6 +92,7 @@ if uploaded_image is not None:
      caption="Uploaded image",
      width=300
     )
+
 if st.button("Analyze image"):
     with st.spinner("LeAI is analyzing your image..."):
      results = analyze_image(image)
