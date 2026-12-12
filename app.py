@@ -30,7 +30,9 @@ Question = st.chat_input("Ask your question...")
 #Predetermined Question 
 answer = "I do not know how to answer that yet, but I'm still learning, hope Jose can imrpove me to help you with better answers:)"
 
-"""
+
+Question = st.chat_input("Ask your question...")
+
 if Question:
 
     st.session_state.messages.append({
@@ -41,27 +43,9 @@ if Question:
     with st.chat_message("user"):
         st.write(Question)
 
-    text = Question.lower()
+    intention = detect_intentions(Question)
 
-    intentions = detect_intentions(Question)
-
-    if intentions == "Greeting":
-        answer = "Hello!, I am LeAI, How are you?"
-
-    elif intentions == "Name":
-        answer = "I am LeAI, Jose Leal's assistant"
-        
-    elif intentions == "Feeling":
-        answer = "I am doing good, and hope you too!, feel free to ask me what ever you want"
-
-    elif intentions == "Python":
-        answer = "Python is a programming language, actually I was develop there."
-
-    elif intentions == "Unknown":
-        answer = "I am sorry, I do not undertand your question yet, but I'm still learning, hope Jose can imrpove me to help you with better answers:)"
-    else:
-        answer = "I do not know how to answer that yet, but I'm still learning, hope Jose can imrpove me to help you with better answers:)"
-    
+    answer = get_answer(intention)
 
     with st.chat_message("assistant"):
         st.write(answer)
@@ -70,11 +54,6 @@ if Question:
         "role": "assistant",
         "content": answer
     })
-"""
-
-Intentions = detect_intentions(Question)
-
-answer = get_answer(intention)
 
 st.divider()
 
