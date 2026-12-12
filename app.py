@@ -74,7 +74,7 @@ if Question:
 
 Intentions = detect_intentions(Question)
 
-answer = get_answer(Intentions)
+answer = get_answer(intention)
 
 st.divider()
 
