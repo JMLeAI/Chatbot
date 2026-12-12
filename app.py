@@ -1,11 +1,12 @@
 #chatbot
 import streamlit as st
 
+from npl_model import detect_intentions
+
 st.set_page_config(
     page_title="LeAI Chatbot",
     page_icon="🤖"
 )
-
 
 col1,col2 = st.columns([1,4])
 
@@ -36,17 +37,20 @@ if Question:
 
     text = Question.lower()
 
-    if "hi" in text:
-        answer = "¡Hello! ¿how are you?"
+    intention = detect_intentions(Question)
 
-    elif "name" in text:
-        answer = "I am the chatbor of Jose Leal"
+    if intention == "Greeting":
+        answer = "Hello!, I am LeAI, How are you?"
 
-    elif "python" in text:
-        answer = "Python is a programming lenguage."
+    elif intention == "Name":
+        anser = "I am LeAI, Jose Leal's assistant"
+
+    elif intention == "Python":
+        answer = "Python is a programming language, actually I was develop there."
 
     else:
-        answer = "Still learning🤖"
+        answer = "I do not know how to answer that yet, but I'm still learning, hope Jose can imrpove me to help you with better answers:)"
+    
 
     with st.chat_message("assistant"):
         st.write(answer)
