@@ -18,7 +18,7 @@ Intentions = [
   "Greeting",
   "Greeting",
   "Name",
-  "Name",
+  "Feeling",
   "Python",
   "Python",
   "You",
