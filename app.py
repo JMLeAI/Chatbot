@@ -87,7 +87,7 @@ if uploaded_image is not None:
      width=300
     )
 if st.button("Analyze image"):
-    with st.spinner("LeAI is analyzing your image...")
+    with st.spinner("LeAI is analyzing your image..."):
      results = analyze_image(image)
     st.success("Analysis completed!")
     for _, label, probability in results:
