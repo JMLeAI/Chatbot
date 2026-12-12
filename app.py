@@ -37,7 +37,7 @@ if Question:
 
     text = Question.lower()
 
-    intention = detect_intentions(Question)
+    intentions = detect_intentions(Question)
 
     if intentions == "Greeting":
         answer = "Hello!, I am LeAI, How are you?"
