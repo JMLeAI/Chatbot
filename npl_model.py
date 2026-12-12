@@ -1,6 +1,19 @@
+import pandas as pd
+
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.naive_bayes import MultinomialNB
 
+data = pd.read_excel(
+  "LeAI_knowledge.xlsx",
+  engine="openpyxl"
+)
+
+data.columns = data.columns.str.strip()
+data = data.dropna(subset=["Question","Intention"]
+Questions = data["Question"].astype(str).tolist()
+Intentions = data["Intention"].astype(str).tolist()
+
+"""
 Questions = [
   #Greeting
   "Hello",
@@ -44,6 +57,7 @@ Intentions = [
   "You",
   "You"
 ]
+"""
 
 vectorizer = TfidfVectorizer(
   lowercase=True,
@@ -52,7 +66,7 @@ vectorizer = TfidfVectorizer(
 
 x = vectorizer.fit_transform(Questions)
 
-Model = MultinomialNB()
+Model = MultinomialNB(alpha=0.1)
 Model.fit(x, Intentions)
 
 def detect_intentions(text):
@@ -67,8 +81,6 @@ def detect_intentions(text):
   
   if max_probability < 0.50:
     return "Unknown"
-  
-  Intentions = Model.classes_[probabilities.argmax()]
 
-  return Intentions
+  return Model.predict(text_vectorizer)[0]
 
