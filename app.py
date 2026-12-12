@@ -43,7 +43,7 @@ if Question:
 
     intention = detect_intentions(Question)
 
-    answer = get_answer(intention)
+    answer = get_answer(intention, Question)
 
     with st.chat_message("assistant"):
         st.write(answer)
