@@ -25,6 +25,9 @@ for messages in st.session_state.messages:
 
 Question = st.chat_input("Escribe tu pregunta...")
 
+#Predetermined Question 
+answer = "I do not know how to answer that yet, but I'm still learning, hope Jose can imrpove me to help you with better answers:)"
+
 if Question:
 
     st.session_state.messages.append({
