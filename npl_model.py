@@ -1,5 +1,5 @@
 import pandas as pd
-
+import random
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.naive_bayes import MultinomialNB
 
@@ -84,3 +84,16 @@ def detect_intentions(text):
 
   return Model.predict(text_vectorizer)[0]
 
+def get_answer(Intentions):
+
+    if Intentions == "Unknown":
+        return "I'm still learning! 🤖"
+
+    answers = data[
+        data["Intention"] == Intentions
+    ]["Answer"].dropna().tolist()
+
+    if answers:
+        return random.choice(answers)
+
+    return "I don't have an answer yet."
