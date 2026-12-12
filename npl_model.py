@@ -25,7 +25,7 @@ Intentions = [
   "You"
 ]
 
-vectorizer = TfidVectorizer()
+vectorizer = TfidfVectorizer()
 x = vectorizer.fit_transform(Questions)
 
 Model = MultinominalNB()
