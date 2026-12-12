@@ -2,6 +2,7 @@
 import streamlit as st
 
 from npl_model import detect_intentions
+from vision_mode import analyze_image
 
 st.set_page_config(
     page_title="LeAI Chatbot",
