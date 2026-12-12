@@ -34,5 +34,5 @@ Model.fit(x, Intentions)
 def detect_intentions(text):
   text_vectorizer = vectorizer.transform([text])
   intention = Model.predict(text_vectorizer)[0]
-  return Intention
+  return Intentions
 
