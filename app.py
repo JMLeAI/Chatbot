@@ -1,7 +1,7 @@
 #chatbot
 import streamlit as st
 
-from npl_model import detect_intentions
+from npl_model import detect_intentions, get_answer
 from vision_model import analyze_image
 from PIL import Image
 
