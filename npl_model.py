@@ -24,6 +24,15 @@ Model = MultinomialNB(alpha=0.1)
 Model.fit(x, Intentions)
 
 def detect_intentions(text):
+
+  if not isinstance(text, str):
+      return "Unknown"
+
+  text = text.strip().lower()
+
+  if not text:
+      return "Unknown"
+  
   text_vectorizer = vectorizer.transform([text])
 
   if text_vectorizer.nnz == 0:
