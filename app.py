@@ -72,9 +72,9 @@ if Question:
     })
 """
 
-intentions = detect_intentions(Question)
+Intentions = detect_intentions(Question)
 
-answer = get_answer(intentions)
+answer = get_answer(Intentions)
 
 st.divider()
 
